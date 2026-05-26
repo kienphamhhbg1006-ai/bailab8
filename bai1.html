@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CNTT Đại Nam - 2026 | Tương Lai Công Nghệ</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary: #00ffcc;
+            --accent: #ff4d4d;
+            --dark: #0b1e4a;
+        }
+
+        body {
+            background: linear-gradient(135deg, #0a1733 0%, #020b1f 100%);
+            color: white;
+            font-family: 'Segoe UI', system-ui, sans-serif;
+            overflow-x: hidden;
+        }
+
+        .hero {
+            background: linear-gradient(rgba(11, 30, 74, 0.85), rgba(6, 20, 58, 0.9)), 
+                        url('image(1).png') center/cover no-repeat;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            position: relative;
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 200px;
+            background: linear-gradient(transparent, var(--dark));
+        }
+
+        .header h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            background: linear-gradient(90deg, #fff, var(--primary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .glass {
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+        }
+
+        .card-major {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            height: 100%;
+        }
+
+        .card-major:hover {
+            transform: translateY(-15px) scale(1.03);
+            box-shadow: 0 25px 50px -12px rgba(0, 255, 204, 0.3);
+        }
+
+        .tag {
+            display: inline-block;
+            padding: 10px 22px;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 1.1rem;
+            margin-bottom: 15px;
+        }
+
+        .neon-text {
+            text-shadow: 0 0 20px var(--primary);
+        }
+
+        .stat-number {
+            font-size: 2.8rem;
+            font-weight: 700;
+            color: var(--primary);
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="container position-relative">
+            <div class="row justify-content-center text-center">
+                <div class="col-lg-10">
+                    <h1 class="display-3 mb-3 neon-text">ĐÀO TẠO CÔNG NGHỆ THÔNG TIN</h1>
+                    <p class="fs-3 mb-4 text-warning">Khoa CNTT - Trường Đại học Đại Nam | Khóa 2026</p>
+                    <p class="lead mb-5">Nơi kiến tạo tương lai công nghệ - Học thực tiễn, Làm chuyên nghiệp</p>
+                    
+                    <div class="d-flex justify-content-center gap-3">
+                        <a href="#" class="btn btn-lg px-5 py-3 rounded-pill fw-bold" 
+                           style="background: var(--primary); color: black;">
+                            <i class="fas fa-rocket me-2"></i>ĐĂNG KÝ XÉT TUYỂN
+                        </a>
+                        <a href="#" class="btn btn-outline-light btn-lg px-5 py-3 rounded-pill">
+                            Tìm hiểu chương trình
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="container py-5">
+
+        <!-- CHUYÊN NGÀNH -->
+        <h2 class="text-center mb-5 display-5 fw-bold">Các Chuyên Ngành Đào Tạo 2026</h2>
+
+        <div class="row g-4">
+
+            <!-- 1. Công nghệ Thông tin -->
+            <div class="col-lg-4">
+                <div class="card-major glass p-4 h-100 text-center">
+                    <div class="tag bg-danger text-white">💻 CÔNG NGHỆ THÔNG TIN</div>
+                    <img src="image(1).png" class="img-fluid rounded-3 mb-4 shadow" 
+                         style="height: 220px; object-fit: cover;" data-bs-toggle="modal" data-bs-target="#imgModal">
+                    <ul class="list-unstyled text-start">
+                        <li class="mb-3"><i class="fas fa-microchip text-info me-3"></i>Hệ thống nhúng & IoT</li>
+                        <li class="mb-3"><i class="fas fa-laptop-code text-info me-3"></i>Phát triển phần mềm chuyên nghiệp</li>
+                        <li class="mb-3"><i class="fas fa-robot text-info me-3"></i>Robot & Trí tuệ nhân tạo</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 2. Hệ thống Thông tin -->
+            <div class="col-lg-4">
+                <div class="card-major glass p-4 h-100">
+                    <div class="tag" style="background: linear-gradient(45deg, #00bfff, #1e90ff); color: white;">
+                        ☁️ HỆ THỐNG THÔNG TIN
+                    </div>
+                    <div class="text-center my-5">
+                        <div class="d-flex justify-content-center gap-5 fs-1">
+                            <div>⚡</div>
+                            <div>🗄️</div>
+                            <div>📱</div>
+                        </div>
+                    </div>
+                    <p class="text-center text-light">Quản trị hệ thống • Cơ sở dữ liệu • Phát triển ứng dụng doanh nghiệp</p>
+                </div>
+            </div>
+
+            <!-- 3. Khoa học Máy tính -->
+            <div class="col-lg-4">
+                <div class="card-major glass p-4 h-100 text-center">
+                    <div class="tag" style="background: linear-gradient(45deg, #8a2be2, #ff00ff); color: white;">
+                        🧠 KHOA HỌC MÁY TÍNH
+                    </div>
+                    <div class="row text-center mt-4">
+                        <div class="col-6 border-end">
+                            <h1 class="stat-number">📊</h1>
+                            <p>Khoa học Dữ liệu</p>
+                        </div>
+                        <div class="col-6">
+                            <h1 class="stat-number">🤖</h1>
+                            <p>Trí tuệ Nhân tạo</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- HIGHLIGHTS -->
+        <div class="row mt-5 g-4">
+            <div class="col-md-4">
+                <div class="glass p-4 text-center">
+                    <h1 class="text-warning"><i class="fas fa-graduation-cap"></i></h1>
+                    <h5>Chương trình Thực tiễn</h5>
+                    <p class="text-light">Học 70% thực hành - Dự án thật từ doanh nghiệp</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="glass p-4 text-center">
+                    <h1 class="text-warning"><i class="fas fa-handshake"></i></h1>
+                    <h5>Cơ hội Thực tập & Việc làm</h5>
+                    <p class="text-light">Hơn 50 doanh nghiệp đối tác</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="glass p-4 text-center">
+                    <h1 class="text-warning"><i class="fas fa-globe"></i></h1>
+                    <h5>Hệ sinh thái Công nghệ</h5>
+                    <p class="text-light">Câu lạc bộ AI, Robotics, Dev Club</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- MODAL -->
+    <div class="modal fade" id="imgModal">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content bg-dark border-0">
+                <div class="modal-body p-0">
+                    <img src="image(1).png" class="w-100" style="border-radius: 10px;">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
